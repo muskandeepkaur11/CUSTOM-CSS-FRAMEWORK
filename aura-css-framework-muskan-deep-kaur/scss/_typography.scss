@@ -1,0 +1,21 @@
+// _typography.scss
+body {
+  font-family: var(--font-main);
+  color: var(--text);
+  background: #f5f7fb;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  color: var(--text);
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+p { margin: 0 0 1rem 0; color: var(--muted); }
+a { color: var(--primary); text-decoration: none; transition: var(--transition); }
+a:hover { text-decoration: underline; }
+.small { font-size: 0.875rem; }
+.lead { font-size: 1.125rem; color: var(--text); }

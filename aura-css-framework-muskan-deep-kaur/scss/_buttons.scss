@@ -1,0 +1,19 @@
+// _buttons.scss
+.btn {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: opacity var(--transition), transform var(--transition);
+  text-decoration: none;
+  text-align: center;
+}
+.btn:hover { opacity: 0.92; transform: translateY(-1px); }
+.btn--secondary { background: var(--secondary); }
+.btn--outline { background: transparent; border: 2px solid var(--primary); color: var(--primary); }
+.btn--sm { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
+.btn--lg { padding: 0.75rem 1.25rem; font-size: 1.125rem; }

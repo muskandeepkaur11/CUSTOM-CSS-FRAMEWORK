@@ -1,0 +1,36 @@
+// _variables.scss - AURA CSS (Professional theme)
+$primary: #0b63d3 !default;
+$secondary: #0f7bdc !default;
+$accent: #0b63d3 !default;
+$success: #2bb673 !default;
+$danger: #e03b3b !default;
+$light: #ffffff !default;
+$muted: #6b7280 !default;
+$text: #1f2937 !default;
+$font-main: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial !default;
+$border-radius: 6px !default;
+$transition: 0.25s ease !default;
+
+$space-scale: (
+  0: 0,
+  1: 0.25rem,
+  2: 0.5rem,
+  3: 1rem,
+  4: 1.5rem,
+  5: 2rem
+) !default;
+
+// CSS variables export for runtime customization
+:root {
+  --primary: #{$primary};
+  --secondary: #{$secondary};
+  --accent: #{$accent};
+  --success: #{$success};
+  --danger: #{$danger};
+  --light: #{$light};
+  --muted: #{$muted};
+  --text: #{$text};
+  --font-main: #{$font-main};
+  --radius: #{$border-radius};
+  --transition: #{$transition};
+}
